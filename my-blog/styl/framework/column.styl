@@ -1,0 +1,97 @@
+.blog-columns
+  padding 20px
+
+.blog-columns--head
+  display flex
+  align-items baseline
+  justify-content space-between
+  border-bottom 1px solid #d8d8d8
+
+  & h2
+    margin 0 0 16px
+    font-size 22px
+
+  & span
+    color #666
+
+.blog-column--create
+  display grid
+  gap 8px
+  max-width 520px
+  margin 18px 0 24px
+
+  & > div
+    display flex
+    gap 8px
+
+  & input
+    flex 1
+    min-width 0
+    padding 8px
+    border 1px solid #c9c9c9
+
+  & button
+    padding 8px 14px
+    border 0
+    background-color #365f75
+    color #fff
+
+.blog-column--grid
+  position relative
+  min-height 1px
+
+.blog-column--item
+  display grid
+  position absolute
+  gap 10px
+  width 31%
+  min-height 105px
+  align-content center
+  padding 16px
+  margin-bottom 12px
+  border 1px solid #d6d6d6
+  color #263943
+  text-decoration none
+
+  &.is-wide
+    width 64%
+
+  &.is-tall
+    min-height 160px
+
+  &.is-large
+    width 64%
+    min-height 160px
+
+  &:hover
+    border-color #365f75
+    text-decoration none
+
+  & span
+    color #666
+    font-size 14px
+
+.blog-column--filter
+  display flex
+  align-items baseline
+  gap 14px
+  margin-bottom 16px
+
+  & h2
+    margin 0
+    font-size 22px
+
+.blog-column--empty
+  color #666
+
+@media (max-width: 767px)
+  .blog-column--item,
+  .blog-column--item.is-wide,
+  .blog-column--item.is-large
+    width 47%
+
+@media (max-width: 480px)
+  .blog-column--item,
+  .blog-column--item.is-wide,
+  .blog-column--item.is-large
+    width 100%

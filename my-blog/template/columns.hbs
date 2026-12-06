@@ -1,0 +1,27 @@
+<section class="blog-columns">
+  <header class="blog-columns--head">
+    <h2>文章分类</h2>
+    <span>{{list.length}} 个分类</span>
+  </header>
+
+  {{#if isLoggedIn}}
+  <form class="blog-column--create" data-column-form>
+    <label for="column-name">新建分类</label>
+    <div>
+      <input id="column-name" name="columnName" type="text" maxlength="40" placeholder="分类名称" required>
+      <button type="submit" data-column-submit>创建分类</button>
+    </div>
+  </form>
+  {{/if}}
+
+  <div class="blog-column--grid">
+    {{#each list}}
+    <a class="blog-column--item {{layoutClass}}" href="javascript:;" data-router="column" data-id="{{_id}}">
+      <strong>{{name}}</strong>
+      <span>{{aids.length}} 篇文章</span>
+    </a>
+    {{else}}
+    <p class="blog-column--empty">还没有分类</p>
+    {{/each}}
+  </div>
+</section>

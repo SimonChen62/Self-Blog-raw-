@@ -1,0 +1,47 @@
+<article class="blog-article typo">
+  <a href="#/index" data-router="index">返回文章列表</a>
+  {{#if canEdit}}
+  <a href="javascript:;" data-router="editArticle" data-id="{{_id}}">编辑文章</a>
+  {{/if}}
+  <h3 class="blog-article--title blog-item--title">{{title}}</h3>
+  <div class="blog-article--info">
+    <span>{{authorName}}</span>
+    <span><i class="glyphicon glyphicon-time"></i> {{date}}</span>
+    <span><i class="glyphicon glyphicon-heart-empty"></i> {{like_num}}</span>
+    <span><i class="glyphicon glyphicon-eye-open"></i> {{hit_num}}</span>
+    <span><i class="glyphicon glyphicon-edit"></i> {{comment_num}}</span>
+  </div>
+  {{#if cover}}
+  <img class="blog-item--illu" src="{{cover}}" alt="文章封面">
+  {{/if}}
+  <div class="blog-article--content">{{{body}}}</div>
+
+  <section class="blog-comments" aria-labelledby="comments-title">
+    <h3 id="comments-title">评论 ({{comment_num}})</h3>
+    {{#if isLoggedIn}}
+    <form class="blog-comment--editor blog-comment--form" data-aid="{{_id}}">
+      <label for="article-comment">发表评论</label>
+      <textarea id="article-comment" class="blog-comment--input" name="content" maxlength="2000"
+        placeholder="写下你的评论" required></textarea>
+      <button class="blog-comment--submit" data-comment-submit type="submit">提交评论</button>
+    </form>
+    {{else}}
+    <p class="blog-comment--login">登录后可以发表评论。<a href="javascript:;" data-modal="login">登录</a></p>
+    {{/if}}
+
+    <ul class="blog-comment--list">
+      {{#each comments}}
+      <li class="blog-comment--item">
+        <div class="blog-comment--user">
+          <img class="blog-comment--avatar" src="{{avatarUrl}}" data-fallback-src="{{../avatarFallback}}" alt="">
+          <strong>{{displayName}}</strong>
+          <time>{{date}}</time>
+        </div>
+        <p>{{content}}</p>
+      </li>
+      {{else}}
+      <li class="blog-comment--empty">还没有评论</li>
+      {{/each}}
+    </ul>
+  </section>
+</article>

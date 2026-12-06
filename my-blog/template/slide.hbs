@@ -1,0 +1,21 @@
+<div class="blog-avatar">
+  <img class="blog-avatar--pic" src="{{avatarUrl}}" data-fallback-src="{{avatarFallback}}" alt="头像">
+</div>
+<div class="blog-info">
+  <h3 class="blog-info--nicknam">{{displayName}}</h3>
+  {{#if isLogin}}
+  <div class="blog-info--state">
+    <div class="blog-state--item blog-line--col">
+      <span class="blog-state--count">{{articleCount}}</span>
+      <span class="blog-state--name">文章</span>
+    </div>
+    <div class="blog-state--item">
+      <a href="#/columns" data-router="columns">
+        <span class="blog-state--count">{{columnCount}}</span>
+        <span class="blog-state--name">分类</span>
+      </a>
+    </div>
+  </div>
+  {{/if}}
+  <p class="blog-info--disc">{{signature}}</p>
+</div>

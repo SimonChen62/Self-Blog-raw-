@@ -1,0 +1,63 @@
+.blog-comments
+  margin-top 32px
+  padding-top 20px
+  border-top 1px solid #d8d8d8
+
+  & h3
+    margin 0 0 16px
+    font-size 20px
+
+.blog-comment--editor
+  display grid
+  gap 10px
+  margin-bottom 24px
+
+  & textarea
+    width 100%
+    min-height 96px
+    padding 10px
+    border 1px solid #c9c9c9
+    resize vertical
+
+  & button
+    justify-self end
+    padding 8px 16px
+    border 0
+    background-color #365f75
+    color #fff
+
+.blog-comment--list
+  display grid
+  gap 12px
+  margin 0
+  padding 0
+  list-style none
+
+.blog-comment--item
+  padding 14px 0
+  border-bottom 1px solid #e3e3e3
+
+  & p
+    margin 10px 0 0
+    white-space pre-wrap
+    overflow-wrap anywhere
+
+.blog-comment--user
+  display flex
+  align-items center
+  gap 9px
+
+  & time
+    margin-left auto
+    color #777
+    font-size 13px
+
+.blog-comment--avatar
+  width 28px
+  height 28px
+  border-radius 50%
+  object-fit cover
+
+.blog-comment--empty,
+.blog-comment--login
+  color #666

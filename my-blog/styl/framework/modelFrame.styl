@@ -1,0 +1,55 @@
+.blog-modal
+  display grid
+  position fixed
+  z-index 888
+  top 0 
+  left 0
+  bottom 0
+  right 0
+  margin auto
+  background-color rgba(0,0,0,.6)
+
+.blog-modal--wrap
+  justify-self center
+  align-self center
+  width 50%
+  padding padding-space * 2  
+  background-color #fff
+  box-shadow 0 0 4px bg-modifier-color 
+  border-radius radius-theme-size
+  border 2px solid  bg-theme-color
+
+.blog-modal--head
+  display: grid
+  grid-template-areas: ". title close" 
+  grid-template-columns: 1fr 8fr 1fr;
+  justify-content center  
+  align-items center
+  padding-bottom padding-space
+  border-bottom 1px solid bg-theme-color
+  &>button 
+    grid-area: close
+
+.blog-modal--title
+  grid-area: title
+  font-size font-size-h * 2
+  text-align: center
+
+.blog-modal--close
+  font-size font-size-h * 3
+.blog-modal--content
+  padding padding-space*2 padding-space*6 padding-space*2 padding-space*2 
+.blog-modal--foot 
+  display flex
+  justify-content flex-end
+  gap padding-space
+  &>button 
+    width 180px
+    
+.form-group
+  margin-bottom padding-space*4
+  .help-block
+    position absolute
+    top 30px
+    color red
+

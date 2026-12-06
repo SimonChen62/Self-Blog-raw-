@@ -1,0 +1,10 @@
+{{#if isLogin}}
+{{!-- jump to write --}}
+<a href="#/info" data-router="info" class="blog-head--avatar" title="个人信息">
+  <img src="{{avatarUrl}}" data-fallback-src="{{avatarFallback}}" alt="头像">
+  <i class="blog-head--write glyphicon glyphicon-pencil"></i>
+</a>
+{{else}}
+<a href="javascript:;" class="blog-btn--login" data-modal="login">登录</a> /
+<a href="javascript:;" class="blog-btn--register" data-modal="register">注册</a>
+{{/if}}

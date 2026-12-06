@@ -1,0 +1,23 @@
+.blog-message
+  position fixed
+  z-index 9999
+  bottom 0
+  left 0
+  width 100%
+  pointer-events none
+
+  .alert
+    margin 8px auto
+    max-width 680px
+    text-align center
+
+    &.move
+      animation message-slide-up 3s .3s forwards
+
+@keyframes message-slide-up
+  0%, 80%
+    opacity 1
+    transform translateY(0)
+  100%
+    opacity 0
+    transform translateY(-60px)

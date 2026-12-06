@@ -1,0 +1,36 @@
+# Dependencies and generated bundles
+node_modules/
+dist/
+coverage/
+.cache/
+*.log
+
+# Local archives and course backups
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Keys, local configuration and database exports
+*.pem
+*.key
+*.cer
+.env
+.env.*
+!.env.example
+expre-login/auth/*
+!expre-login/auth/.gitkeep
+expre-login/user/
+expre-login/uploads/*
+!expre-login/uploads/.gitkeep
+*.bson
+*.dump
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

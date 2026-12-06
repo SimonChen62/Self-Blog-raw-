@@ -1,0 +1,11 @@
+{{#each list}}
+{{#if route}}
+<a class="blog-toolbar--item" href="#/{{route}}" data-router="{{route}}">
+  <i class="glyphicon glyphicon-{{icon}}"></i><span>{{content}}</span>
+</a>
+{{else}}
+<div class="blog-toolbar--item">
+  <i class="glyphicon glyphicon-{{icon}}"></i><span>{{label}} {{content}}</span>
+</div>
+{{/if}}
+{{/each}}

@@ -1,0 +1,135 @@
+@import "./framework/variable.styl"
++prefix-classes("blog-")
+
+  .head {
+    display: grid;
+    grid-template-columns: 1fr 4fr 3fr 2fr;
+    grid-template-rows: 60px;
+    padding: 18px 20px;
+    background-color: #f1f1f1;
+    justify-content: space-between;
+    align-content: center;
+  }
+
+  .head--logo {
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    overflow: hidden;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+  }
+
+  .head--logo>span {
+    display: block;
+    text-indent: -9999px;
+  }
+
+  .head--nav {
+    display: grid;
+    align-content: center;
+    text-align: center;
+  }
+
+  .nav--list {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    font-size: 20px;
+    margin: 0;
+    align-content: center;
+    align-items: center;
+  }
+
+  .nav--list>li {
+    align-self: center;
+    text-align: center;
+  }
+
+  .head--search {
+    justify-self: center;
+    align-self: center;
+    border-radius: 6px;
+    padding: 4px;
+    box-shadow: 0 0 2px #222;
+    font-size: 18px;
+    margin: 0;
+  }
+
+  .input--search {
+    border: 0;
+    outline: 0;
+    background-color: rgba(0, 0, 0, 0);
+    padding: 0 6px;
+    font-size: 14px;
+
+  }
+
+  .head--search>i {
+    vertical-align: middle;
+  }
+
+  .head--search>button
+    border 0
+    background transparent
+    cursor pointer
+
+  .head--login {
+    justify-self: center;
+    align-self: center;
+    font-size: 16px;
+    color: #ccc;
+  }
+
+  .head-menu {
+    align-self: center;
+    justify-self: center;
+    font-size: 40px;
+    grid-column-start: 4;
+  }
+
+  .head-menu
+    #dLabel
+      border:  none
+    ul
+      width 70px
+      min-width 70px
+      left auto
+      right -16px
+      top 100%
+      margin-top 5px
+
+  // 登录后的用户图标
+  .head--avatar
+    position relative
+    display flex
+    justify-content center
+    align-items center
+    overflow hidden
+    width 40px
+    height 40px
+    border-radius 50%
+    cursor pointer
+
+  .head--avatar > img
+    width 100%
+    height 100%
+    object-fit cover
+
+  .head--write
+    position absolute
+    display flex
+    top 0
+    right 0
+    bottom 0
+    left 0
+    width 100%
+    justify-content center
+    align-items center
+    color #fff
+    transform translateY(50px)
+    transition transform .3s
+
+  .head--avatar:hover .head--write
+    transform translateY(0)

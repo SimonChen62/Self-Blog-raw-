@@ -1,0 +1,41 @@
+{
+  "name": "my-blog",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack --config ./config/webpack.prod.js",
+    "dev": "webpack --config ./config/webpack.dev.js",
+    "start": "webpack serve --config ./config/webpack.dev.js"
+  },
+  "dependencies": {
+    "axios": "^1.20.0",
+    "bootstrap": "^3.4.1",
+    "bootstrap-icons": "^1.13.2",
+    "jquery": "^3.7.1",
+    "jsencrypt": "^3.5.4",
+    "packery": "^3.0.0",
+    "sme-router": "^0.12.8",
+    "store": "^2.0.12",
+    "validator.tool": "^2.2.6",
+    "wangeditor": "^4.7.15"
+  },
+  "devDependencies": {
+    "css-loader": "^7.1.5",
+    "handlebars": "^4.7.10",
+    "handlebars-loader": "^1.7.3",
+    "html-webpack-plugin": "^5.6.8",
+    "style-loader": "^4.0.0",
+    "stylus": "^0.64.0",
+    "stylus-loader": "^9.0.0",
+    "webpack": "^5.112.2",
+    "webpack-bundle-analyzer": "^5.4.0",
+    "webpack-cli": "^7.2.3",
+    "webpack-dev-server": "^6.1.0",
+    "webpack-merge": "^6.0.1"
+  }
+}

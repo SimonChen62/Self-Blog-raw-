@@ -1,0 +1,40 @@
+<div class="blog-write">
+  <div class="blog-write--meta">
+    <label>
+      文章标题
+      <input class="blog-write--title" type="text" maxlength="80" value="{{article.title}}" placeholder="请输入文章标题">
+    </label>
+    {{#if isEditing}}
+    <label>
+      所属分类
+      <input type="text" value="{{article.column.name}}" disabled>
+    </label>
+    {{else}}
+    <label>
+      所属分类
+      <select class="blog-write--column">
+        <option value="">请选择分类</option>
+        {{#each columns}}
+        <option value="{{this._id}}" {{#if selected}}selected{{/if}}>{{this.name}}</option>
+        {{/each}}
+      </select>
+    </label>
+    {{/if}}
+    <label>
+      文章封面（可选）
+      <input class="blog-write--cover" type="file" accept="image/*">
+    </label>
+  </div>
+  {{#if article.cover}}
+  <p>当前封面：<img class="blog-write--current-cover" src="{{article.cover}}" alt="当前封面"></p>
+  {{/if}}
+
+  <div class="blog-write--wrap">
+
+  </div>
+
+  <div class="blog-write--control">
+    <a data-router="editor/clean" href="javascript:;">清空</a>
+    <a data-router="editor/submit" href="javascript:;">{{#if isEditing}}保存修改{{else}}提交{{/if}}</a>
+  </div>
+</div>

@@ -1,0 +1,10 @@
+* text=auto
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.hbs text eol=lf
+*.html text eol=lf
+*.styl text eol=lf
+*.jpg binary
+*.jpeg binary
+*.png binary

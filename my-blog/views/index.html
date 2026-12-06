@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+</head>
+
+<body id='page'>
+  <header class="blog-head ">
+
+    <h1 class="blog-head--logo">
+      <span>CZQ-BLOG</span>
+      <a href="#">
+        <img src="<%= require('../public/images/logo.jpg') %>" data-asset="logo" alt="logo!">
+      </a>
+    </h1>
+
+    <nav class="blog-head--nav hidden-sm hidden-xs">
+      <ul class="blog-nav--list ">
+        <li><a href="#/index" data-router="index">首页</a></li>
+        <li><a href="#/columns" data-router="columns">分类</a></li>
+        <li><a href="#">介绍</a></li>
+        <li><a href="#">作品</a></li>
+        <li><a href="#">展望</a></li>
+        <li><a href="#">心得</a></li>
+        <li><a href="#">空间</a></li>
+      </ul>
+    </nav>
+    <div class="blog-head--search hidden-sm hidden-xs ">
+      <input class="blog-input--search" data-input="articles" placeholder="搜索标题或正文" aria-label="搜索文章" type="text">
+      <button type="button" data-submit="articles" aria-label="搜索"><i class="bi bi-search"></i></button>
+    </div>
+    <div class="blog-head--login hidden-sm hidden-xs">
+      <a href="javascript:;" class="blog-btn--login" data-modal="login">登录</a> / <a href="javascript:;"
+        class="blog-btn--register" data-modal="register">注册</a>
+    </div>
+    <div class="blog-head-menu visible-sm visible-xs dropdown">
+      <button id="dLabel" class="bi bi-list" type="button" data-toggle="dropdown" aria-haspopup="true"
+        aria-expanded="false">
+      </button>
+      <ul class="dropdown-menu" aria-labelledby="dLabel">
+        <li><a href="#/info" data-router="info">个人信息</a></li>
+        <li><a href="#/index" data-router="index">首页</a></li>
+        <li><a href="#/columns" data-router="columns">分类</a></li>
+        <li><a href="#">介绍</a></li>
+        <li><a href="#">作品</a></li>
+        <li><a href="#">展望</a></li>
+        <li><a href="#">心得</a></li>
+        <li><a href="#">空间</a></li>
+        <li><a href="#" data-modal="login">登录</a></li>
+        <li><a href="#" data-modal="register">注册</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container blog-main">
+    <div class="row">
+      <section class="blog-slide col-xs-6 col-xs-offset-3 col-lg-3 col-md-3  col-md-offset-0">
+        <div class="blog-slide-wrap">
+          <p>正在读取个人信息…</p>
+        </div>
+      </section>
+
+      <section class="blog-container col-lg-9 col-md-9 col-xs-12">
+        <p>正在加载文章…</p>
+      </section>
+    </div>
+
+    <aside class="blog-toolbar"></aside>
+  </main>
+  <footer>
+
+  </footer>
+
+  <!-- 登录注册 -->
+  <div class="blog-modal">
+
+  </div>
+
+  <div class="blog-message" aria-live="polite"></div>
+</body>
+
+</html>

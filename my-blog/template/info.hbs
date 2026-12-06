@@ -1,0 +1,26 @@
+<section class="blog-user-info">
+  <h2>{{title}}</h2>
+  <form data-profile-form novalidate>
+    <div class="blog-profile--avatar">
+      <img src="{{avatarUrl}}" data-avatar-preview data-fallback-src="{{avatarFallback}}" alt="头像预览">
+      <div>
+        <label for="profile-avatar">更换头像</label>
+        <input id="profile-avatar" type="file" data-avatar-input accept="image/jpeg,image/png,image/gif,image/webp">
+        <p>JPG、PNG、GIF、WebP，最大 100 KiB；选好后点击保存修改。</p>
+        <p class="blog-profile--error" data-avatar-error></p>
+      </div>
+    </div>
+    {{#each formData}}
+    <div class="blog-profile--field">
+      <label for="profile-{{query}}">{{label}}</label>
+      <input id="profile-{{query}}" name="{{query}}" type="{{type}}" value="{{value}}"
+        placeholder="{{placeholder}}" {{#if readonly}}readonly{{/if}}>
+      <p class="blog-profile--error" data-error-for="{{query}}"></p>
+    </div>
+    {{/each}}
+    <div class="blog-profile--actions">
+      <a href="#/index" data-router="index">取消</a>
+      <button type="submit">保存修改</button>
+    </div>
+  </form>
+</section>

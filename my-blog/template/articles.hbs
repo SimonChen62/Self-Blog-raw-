@@ -1,0 +1,32 @@
+{{#if columnName}}
+<div class="blog-column--filter">
+  <a href="javascript:;" data-router="columns">全部分类</a>
+  <h2>{{columnName}}</h2>
+</div>
+{{/if}}
+{{#if keyword}}
+<p class="blog-search--result">搜索“{{keyword}}”：本页找到 {{count}} 篇文章。<a href="#/index" data-router="index">查看全部文章</a></p>
+{{/if}}
+{{#each list}}
+<article class="blog-content--item">
+  <a href="#/article/{{_id}}" data-router="article" data-id="{{_id}}">
+    <h3 class="blog-item--title">{{title}}</h3>
+    <p class="blog-item--date"><i class="glyphicon glyphicon-time"></i> {{date}}</p>
+    <p class="blog-item--author">{{authorName}}</p>
+    {{#if cover}}
+    <img class="blog-item--illu" src="{{cover}}" alt="文章封面">
+    {{/if}}
+    <p class="blog-item--desc">{{summary}}</p>
+    <p class="blog-item--tags">
+      <span class="blog-tags--hit">浏览 ({{hit_num}})</span>
+      <span class="blog-tags--like">点赞 ({{like_num}})</span>
+      <span class="blog-tags--comment">评论 ({{comment_num}})</span>
+    </p>
+  </a>
+</article>
+{{else}}
+<div class="blog-empty">
+  <p>没有找到对应的文章。</p>
+  <a href="javascript:;" data-router="write" data-column-id="{{columnId}}">去写一篇吧</a>
+</div>
+{{/each}}
